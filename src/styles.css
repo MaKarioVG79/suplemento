@@ -1,0 +1,81 @@
+
+/* Estilos base minimalistas y variables para fácil rebranding.
+   Para adaptar a otro rubro, podés modificar variables en `content.ts`
+   o sobrescribir estas en un archivo nuevo. */
+
+:root {
+  --bg: #1c202b;
+  --card: #121723;
+  --text: #e8eef8;
+  --muted: #a9b2c1;
+  --primary: #3ddc97;
+  --accent: #00bcd4;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji';
+  background: radial-gradient(1200px 800px at 10% 10%, #6c6c6d, var(--bg));
+  color: var(--text);
+}
+
+a { color: var(--primary); text-decoration: none; }
+a:hover { opacity: 0.9; }
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  color: #0b0d12;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,0.18);
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+.grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.header, .footer {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(8px);
+  background: rgba(11,13,18,0.6);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer {
+  position: static;
+  margin-top: 40px;
+  padding: 24px 0;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}

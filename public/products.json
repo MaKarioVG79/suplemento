@@ -1,0 +1,10 @@
+[
+  { "name": "Proteína Whey 1kg", "desc": "24g proteína por porción. Bajo en azúcar.", "price": 49999 },
+  { "name": "Creatina Monohidratada 400g", "desc": "5g por porción. Micronizada.", "price": 39999 },
+  { "name": "Multivitamínico Pro + E", "desc": "Complejo balanceado. Uso diario.", "price": 59999 },
+  { "name": "Proteína Whey 1.5kg", "desc": "24g proteína por porción. Bajo en azúcar.", "price": 69999 },
+  { "name": "Creatina Monohidratada 300g", "desc": "5g por porción. Micronizada.", "price": 29999 },
+  { "name": "Multivitamínico Pro", "desc": "Complejo balanceado. Uso diario.", "price": 19999 },
+  { "name": "Creatina Monohidratada 600g", "desc": "5g por porción. Micronizada.", "price": 49999 },
+  { "name": "Multivitamínico Pro + D", "desc": "Complejo balanceado. Uso diario.", "price": 29999 }
+]
